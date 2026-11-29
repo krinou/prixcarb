@@ -136,12 +136,12 @@
     "maxLon": 4.86654
   },
   {
-    "dep": "59",
-    "nbStations": 253,
-    "minLat": 50.01785,
-    "maxLat": 51.06257,
-    "minLon": 2.1123,
-    "maxLon": 4.1488
+    "dep": "60",
+    "nbStations": 117,
+    "minLat": 49.0967,
+    "maxLat": 49.666,
+    "minLon": 1.72299,
+    "maxLon": 3.05
   },
   {
     "dep": "42",
@@ -160,20 +160,20 @@
     "maxLon": 2.00547
   },
   {
-    "dep": "60",
-    "nbStations": 117,
-    "minLat": 49.0967,
-    "maxLat": 49.666,
-    "minLon": 1.72299,
-    "maxLon": 3.05
-  },
-  {
     "dep": "04",
     "nbStations": 56,
     "minLat": 43.756,
     "maxLat": 44.43082,
     "minLon": 5.597,
     "maxLon": 6.81
+  },
+  {
+    "dep": "59",
+    "nbStations": 252,
+    "minLat": 50.01785,
+    "maxLat": 51.06257,
+    "minLon": 2.1123,
+    "maxLon": 4.1488
   },
   {
     "dep": "74",
@@ -190,6 +190,14 @@
     "maxLat": 43.73168,
     "minLon": 5.69511,
     "maxLon": 6.80566
+  },
+  {
+    "dep": "82",
+    "nbStations": 64,
+    "minLat": 43.8,
+    "maxLat": 44.337,
+    "minLon": 0.851,
+    "maxLon": 1.85779
   },
   {
     "dep": "21",
@@ -214,14 +222,6 @@
     "maxLat": 45.662,
     "minLon": 1.33698,
     "maxLon": 2.50005
-  },
-  {
-    "dep": "82",
-    "nbStations": 64,
-    "minLat": 43.8,
-    "maxLat": 44.337,
-    "minLon": 0.851,
-    "maxLon": 1.85779
   },
   {
     "dep": "62",
@@ -384,20 +384,20 @@
     "maxLon": 3.11959
   },
   {
-    "dep": "67",
-    "nbStations": 148,
-    "minLat": 48.161,
-    "maxLat": 49.02917,
-    "minLon": 7.06428,
-    "maxLon": 8.15625
-  },
-  {
     "dep": "73",
     "nbStations": 92,
     "minLat": 45.166,
     "maxLat": 45.84642,
     "minLon": 5.636,
     "maxLon": 6.97718
+  },
+  {
+    "dep": "67",
+    "nbStations": 148,
+    "minLat": 48.161,
+    "maxLat": 49.02917,
+    "minLon": 7.06428,
+    "maxLon": 8.15625
   },
   {
     "dep": "20",
@@ -537,7 +537,7 @@
   },
   {
     "dep": "54",
-    "nbStations": 93,
+    "nbStations": 94,
     "minLat": 48.442,
     "maxLat": 49.471,
     "minLon": 5.6159,
