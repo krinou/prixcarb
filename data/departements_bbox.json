@@ -1,13 +1,5 @@
 [
   {
-    "dep": "34",
-    "nbStations": 162,
-    "minLat": 43.26912,
-    "maxLat": 43.93026,
-    "minLon": 2.69757,
-    "maxLon": 4.178
-  },
-  {
     "dep": "05",
     "nbStations": 44,
     "minLat": 44.30346,
@@ -38,6 +30,14 @@
     "maxLat": 49.41228,
     "minLon": 0.32107,
     "maxLon": 1.7865
+  },
+  {
+    "dep": "34",
+    "nbStations": 162,
+    "minLat": 43.26912,
+    "maxLat": 43.93026,
+    "minLon": 2.69757,
+    "maxLon": 4.178
   },
   {
     "dep": "80",
