@@ -1,0 +1,453 @@
+[
+  {
+    "id": "90500001",
+    "dep": "90",
+    "enseigne": "Avia",
+    "adresse": "37 Rue Alfred Péchin",
+    "cp": "90500",
+    "ville": "Beaucourt",
+    "latitude": 47.48973,
+    "longitude": 6.92225,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.990",
+        "maj": "2026-12-18 08:00:00"
+      },
+      "SP95": {
+        "valeur": "2.000",
+        "maj": "2026-12-18 08:00:00"
+      },
+      "SP98": {
+        "valeur": "2.060",
+        "maj": "2026-12-18 08:00:00"
+      }
+    }
+  },
+  {
+    "id": "90000015",
+    "dep": "90",
+    "enseigne": "TotalEnergies Access",
+    "adresse": "56, AVENUE DU GENERAL LECLERC",
+    "cp": "90000",
+    "ville": "BELFORT",
+    "latitude": 47.636,
+    "longitude": 6.838,
+    "carburants": {}
+  },
+  {
+    "id": "90008001",
+    "dep": "90",
+    "enseigne": "Leclerc",
+    "adresse": "1 avenue du général de Gaulle",
+    "cp": "90000",
+    "ville": "Belfort",
+    "latitude": 47.628,
+    "longitude": 6.862,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.875",
+        "maj": "2026-12-19 09:30:00"
+      },
+      "SP95": {
+        "valeur": "1.948",
+        "maj": "2026-12-19 09:30:00"
+      },
+      "E85": {
+        "valeur": "0.869",
+        "maj": "2026-12-19 09:30:00"
+      },
+      "E10": {
+        "valeur": "1.858",
+        "maj": "2026-12-19 09:30:00"
+      },
+      "SP98": {
+        "valeur": "1.978",
+        "maj": "2026-12-19 09:30:00"
+      }
+    }
+  },
+  {
+    "id": "90500002",
+    "dep": "90",
+    "enseigne": "Système U",
+    "adresse": "Rue Alfred Péchin",
+    "cp": "90500",
+    "ville": "BEAUCOURT",
+    "latitude": 47.49,
+    "longitude": 6.922,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.964",
+        "maj": "2026-12-15 16:56:29"
+      },
+      "SP95": {
+        "valeur": "1.970",
+        "maj": "2026-12-15 16:56:29"
+      },
+      "E10": {
+        "valeur": "1.902",
+        "maj": "2026-12-15 16:56:30"
+      },
+      "SP98": {
+        "valeur": "2.060",
+        "maj": "2026-12-18 15:26:05"
+      }
+    }
+  },
+  {
+    "id": "90000009",
+    "dep": "90",
+    "enseigne": "Avia",
+    "adresse": "57 Avenue d'Altkirch",
+    "cp": "90000",
+    "ville": "Belfort",
+    "latitude": 47.636,
+    "longitude": 6.873,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.999",
+        "maj": "2026-12-18 08:34:30"
+      },
+      "SP95": {
+        "valeur": "1.999",
+        "maj": "2026-12-18 08:34:30"
+      },
+      "E85": {
+        "valeur": "0.899",
+        "maj": "2026-12-18 08:34:30"
+      },
+      "SP98": {
+        "valeur": "2.059",
+        "maj": "2026-12-18 08:34:30"
+      }
+    }
+  },
+  {
+    "id": "90100004",
+    "dep": "90",
+    "enseigne": "Avia",
+    "adresse": "62 faubourg de Belfort",
+    "cp": "90100",
+    "ville": "Delle",
+    "latitude": 47.511,
+    "longitude": 7.001,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.999",
+        "maj": "2026-12-15 08:00:00"
+      },
+      "SP95": {
+        "valeur": "1.999",
+        "maj": "2026-12-15 08:00:00"
+      },
+      "GPLc": {
+        "valeur": "1.090",
+        "maj": "2026-12-14 17:53:35"
+      },
+      "SP98": {
+        "valeur": "2.049",
+        "maj": "2026-12-15 08:00:00"
+      }
+    }
+  },
+  {
+    "id": "90300004",
+    "dep": "90",
+    "enseigne": "Intermarché Contact",
+    "adresse": "21 RUE ARISTIDE BRIAND",
+    "cp": "90300",
+    "ville": "OFFEMONT",
+    "latitude": 47.659,
+    "longitude": 6.868,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.898",
+        "maj": "2026-12-17 16:13:18"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-17 16:13:19"
+      },
+      "E10": {
+        "valeur": "1.878",
+        "maj": "2026-12-17 16:13:19"
+      }
+    }
+  },
+  {
+    "id": "90300002",
+    "dep": "90",
+    "enseigne": "Système U",
+    "adresse": "30, rue de Turenne",
+    "cp": "90300",
+    "ville": "VALDOIE",
+    "latitude": 47.66862601099999,
+    "longitude": 6.842203087160001,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.899",
+        "maj": "2026-12-18 20:10:49"
+      },
+      "SP95": {
+        "valeur": "1.949",
+        "maj": "2026-12-18 20:10:49"
+      },
+      "GPLc": {
+        "valeur": "1.069",
+        "maj": "2026-12-18 20:10:49"
+      },
+      "SP98": {
+        "valeur": "1.988",
+        "maj": "2026-12-18 20:10:49"
+      }
+    }
+  },
+  {
+    "id": "90100003",
+    "dep": "90",
+    "enseigne": "Intermarché",
+    "adresse": "37 FAUBOURG DE BELFORT",
+    "cp": "90100",
+    "ville": "DELLE",
+    "latitude": 47.512,
+    "longitude": 6.999,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.854",
+        "maj": "2026-12-18 08:21:39"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-05 08:56:36"
+      },
+      "E10": {
+        "valeur": "1.811",
+        "maj": "2026-12-19 08:00:00"
+      },
+      "SP98": {
+        "valeur": "1.919",
+        "maj": "2026-12-19 08:00:00"
+      }
+    }
+  },
+  {
+    "id": "90150001",
+    "dep": "90",
+    "enseigne": "TotalEnergies",
+    "adresse": "Rue de la baume, RD83",
+    "cp": "90150",
+    "ville": "MENONCOURT",
+    "latitude": 47.688,
+    "longitude": 6.955,
+    "carburants": {
+      "E10": {
+        "valeur": "1.892",
+        "maj": "2026-12-17 06:07:02"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-14 07:20:42"
+      }
+    }
+  },
+  {
+    "id": "90200003",
+    "dep": "90",
+    "enseigne": "TotalEnergies",
+    "adresse": "72 Faubourg de Belfort",
+    "cp": "90200",
+    "ville": "GIROMAGNY",
+    "latitude": 47.735,
+    "longitude": 6.83,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.816",
+        "maj": "2026-12-19 17:14:45"
+      },
+      "E10": {
+        "valeur": "1.868",
+        "maj": "2026-12-19 17:14:45"
+      },
+      "SP98": {
+        "valeur": "1.978",
+        "maj": "2026-12-19 17:14:46"
+      }
+    }
+  },
+  {
+    "id": "90160001",
+    "dep": "90",
+    "enseigne": "Auchan hypermarché",
+    "adresse": "CD 419",
+    "cp": "90160",
+    "ville": "BESSONCOURT",
+    "latitude": 47.641,
+    "longitude": 6.916,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.955",
+        "maj": "2026-12-15 14:15:50"
+      },
+      "GPLc": {
+        "valeur": "1.079",
+        "maj": "2026-12-18 15:18:15"
+      },
+      "E10": {
+        "valeur": "1.902",
+        "maj": "2026-12-15 14:15:50"
+      },
+      "SP98": {
+        "valeur": "1.998",
+        "maj": "2026-12-10 09:45:07"
+      }
+    }
+  },
+  {
+    "id": "90200002",
+    "dep": "90",
+    "enseigne": "Intermarché",
+    "adresse": "3 ZAC du Mont Jean",
+    "cp": "90200",
+    "ville": "GIROMAGNY",
+    "latitude": 47.737,
+    "longitude": 6.836,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.826",
+        "maj": "2026-12-18 08:16:25"
+      },
+      "SP95": {
+        "valeur": "1.872",
+        "maj": "2026-12-18 08:16:25"
+      },
+      "SP98": {
+        "valeur": "1.937",
+        "maj": "2026-12-18 08:16:26"
+      }
+    }
+  },
+  {
+    "id": "90000002",
+    "dep": "90",
+    "enseigne": "TotalEnergies",
+    "adresse": "4 Faubourg de Brisach",
+    "cp": "90000",
+    "ville": "Belfort",
+    "latitude": 47.64,
+    "longitude": 6.868,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.012",
+        "maj": "2026-12-17 14:49:25"
+      },
+      "E10": {
+        "valeur": "1.985",
+        "maj": "2026-12-17 14:49:25"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-17 14:49:25"
+      }
+    }
+  },
+  {
+    "id": "90000014",
+    "dep": "90",
+    "enseigne": "TotalEnergies Access",
+    "adresse": "3 rue de Besançon",
+    "cp": "90000",
+    "ville": "BELFORT",
+    "latitude": 47.626,
+    "longitude": 6.86,
+    "carburants": {
+      "E85": {
+        "valeur": "0.953",
+        "maj": "2026-12-20 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.978",
+        "maj": "2026-12-20 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "90400001",
+    "dep": "90",
+    "enseigne": "Carrefour",
+    "adresse": "Route de montbéliard",
+    "cp": "90400",
+    "ville": "ANDELNANS",
+    "latitude": 47.60022,
+    "longitude": 6.86124,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.886",
+        "maj": "2026-12-18 10:41:36"
+      },
+      "E85": {
+        "valeur": "0.869",
+        "maj": "2026-12-18 10:41:36"
+      },
+      "GPLc": {
+        "valeur": "1.094",
+        "maj": "2026-12-18 10:41:36"
+      },
+      "E10": {
+        "valeur": "1.869",
+        "maj": "2026-12-18 10:41:36"
+      },
+      "SP98": {
+        "valeur": "1.989",
+        "maj": "2026-12-18 10:41:36"
+      }
+    }
+  },
+  {
+    "id": "90000013",
+    "dep": "90",
+    "enseigne": "TotalEnergies",
+    "adresse": "AVENUE D'ALTKIRCH",
+    "cp": "90000",
+    "ville": "BELFORT",
+    "latitude": 47.631,
+    "longitude": 6.867,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.988",
+        "maj": "2026-12-20 00:01:00"
+      },
+      "E85": {
+        "valeur": "0.952",
+        "maj": "2026-12-20 00:01:00"
+      },
+      "E10": {
+        "valeur": "1.959",
+        "maj": "2026-12-20 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-20 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "90130002",
+    "dep": "90",
+    "enseigne": "Intermarché Contact",
+    "adresse": "1 RUE DU GENERAL DE GAULLE",
+    "cp": "90130",
+    "ville": "MONTREUX CHATEAU",
+    "latitude": 47.606879000000006,
+    "longitude": 7.004091,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.909",
+        "maj": "2026-12-17 15:21:02"
+      },
+      "E10": {
+        "valeur": "1.869",
+        "maj": "2026-12-17 15:21:03"
+      }
+    }
+  }
+]
