@@ -1,0 +1,2561 @@
+[
+  {
+    "id": "27340001",
+    "dep": "27",
+    "enseigne": "Système U",
+    "adresse": "75 Avenue Forêt de Bord",
+    "cp": "27340",
+    "ville": "Les Damps",
+    "latitude": 49.301637,
+    "longitude": 1.165554,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.849",
+        "maj": "2026-12-16 01:00:00"
+      },
+      "E85": {
+        "valeur": "0.909",
+        "maj": "2026-10-07 01:00:00"
+      },
+      "E10": {
+        "valeur": "1.859",
+        "maj": "2026-12-16 01:00:00"
+      },
+      "SP98": {
+        "valeur": "1.999",
+        "maj": "2026-12-07 01:00:00"
+      }
+    }
+  },
+  {
+    "id": "27200001",
+    "dep": "27",
+    "enseigne": "Carrefour",
+    "adresse": "Boulevard Édouard Isambard",
+    "cp": "27200",
+    "ville": "VERNON",
+    "latitude": 49.0911,
+    "longitude": 1.47158,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.915",
+        "maj": "2026-12-22 08:20:48"
+      },
+      "E85": {
+        "valeur": "0.885",
+        "maj": "2026-12-22 08:20:49"
+      },
+      "E10": {
+        "valeur": "1.874",
+        "maj": "2026-12-22 14:46:13"
+      },
+      "SP98": {
+        "valeur": "1.980",
+        "maj": "2026-12-22 08:20:49"
+      }
+    }
+  },
+  {
+    "id": "27210003",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Route d'Epaigne",
+    "cp": "27210",
+    "ville": "Beuzeville",
+    "latitude": 49.33721,
+    "longitude": 0.35245,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.888",
+        "maj": "2026-12-21 09:06:43"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-04 08:31:20"
+      },
+      "E10": {
+        "valeur": "1.832",
+        "maj": "2026-12-21 09:06:43"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-15 09:07:03"
+      }
+    }
+  },
+  {
+    "id": "27150004",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "109 rue saint maur",
+    "cp": "27150",
+    "ville": "etrepagny",
+    "latitude": 49.305,
+    "longitude": 1.622,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.999",
+        "maj": "2026-12-17 09:36:06"
+      },
+      "SP95": {
+        "valeur": "1.990",
+        "maj": "2026-12-03 08:06:17"
+      }
+    }
+  },
+  {
+    "id": "27300007",
+    "dep": "27",
+    "enseigne": "TotalEnergies Contact",
+    "adresse": "53 BD SYLLA LEFEVRE",
+    "cp": "27300",
+    "ville": "Bernay",
+    "latitude": 49.089,
+    "longitude": 0.603,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.880",
+        "maj": "2026-12-22 23:59:00"
+      },
+      "SP95": {
+        "valeur": "1.990",
+        "maj": "2026-12-22 15:54:23"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-22 15:54:23"
+      }
+    }
+  },
+  {
+    "id": "27940003",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "19, Rue Charles de Gaulle - Aubevoye",
+    "cp": "27940",
+    "ville": "Le Val-d'Hazey",
+    "latitude": 49.167,
+    "longitude": 1.337,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.805",
+        "maj": "2026-12-19 08:15:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-10 10:16:24"
+      },
+      "E10": {
+        "valeur": "1.869",
+        "maj": "2026-12-10 10:16:24"
+      },
+      "SP98": {
+        "valeur": "1.939",
+        "maj": "2026-12-10 10:16:24"
+      }
+    }
+  },
+  {
+    "id": "27300005",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Rue Bernard Gombert",
+    "cp": "27300",
+    "ville": "Bernay",
+    "latitude": 49.0855,
+    "longitude": 0.59836,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.869",
+        "maj": "2026-12-22 10:28:12"
+      },
+      "E10": {
+        "valeur": "1.829",
+        "maj": "2026-12-22 10:28:12"
+      },
+      "SP98": {
+        "valeur": "1.939",
+        "maj": "2026-12-22 10:28:12"
+      }
+    }
+  },
+  {
+    "id": "27130003",
+    "dep": "27",
+    "enseigne": "Leclerc",
+    "adresse": "Lieu-Dit Merville",
+    "cp": "27320",
+    "ville": "LA MADELEINE-DE-NONANCOURT",
+    "latitude": 48.776,
+    "longitude": 1.211,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.839",
+        "maj": "2026-12-22 11:39:49"
+      },
+      "E10": {
+        "valeur": "1.839",
+        "maj": "2026-12-22 11:39:50"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-22 11:39:50"
+      }
+    }
+  },
+  {
+    "id": "27700005",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "10, AV.DE LA REPUBLIQUE",
+    "cp": "27700",
+    "ville": "LES ANDELYS",
+    "latitude": 49.246,
+    "longitude": 1.415,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.887",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E85": {
+        "valeur": "0.902",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E10": {
+        "valeur": "1.848",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.958",
+        "maj": "2026-12-23 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "27220001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "RD 52",
+    "cp": "27220",
+    "ville": "SAINT-ANDRé-DE-L'EURE",
+    "latitude": 48.913,
+    "longitude": 1.266,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.899",
+        "maj": "2026-12-18 12:03:49"
+      },
+      "E85": {
+        "valeur": "0.859",
+        "maj": "2026-11-25 10:05:10"
+      },
+      "E10": {
+        "valeur": "1.849",
+        "maj": "2026-12-18 12:03:49"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-18 12:03:49"
+      }
+    }
+  },
+  {
+    "id": "27260001",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "12 Route des Anglais",
+    "cp": "27260",
+    "ville": "ÉPAIGNES",
+    "latitude": 49.279,
+    "longitude": 0.438,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.882",
+        "maj": "2026-12-22 08:57:18"
+      },
+      "E10": {
+        "valeur": "1.831",
+        "maj": "2026-12-22 08:41:13"
+      },
+      "SP98": {
+        "valeur": "1.941",
+        "maj": "2026-12-22 08:41:13"
+      }
+    }
+  },
+  {
+    "id": "27190003",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "LE CLOS DU LOUP",
+    "cp": "27190",
+    "ville": "La Bonneville-sur-Iton",
+    "latitude": 48.99526051989999,
+    "longitude": 1.02892868372,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.869",
+        "maj": "2026-12-14 17:34:24"
+      },
+      "E10": {
+        "valeur": "1.899",
+        "maj": "2026-12-12 09:44:02"
+      },
+      "SP98": {
+        "valeur": "1.989",
+        "maj": "2026-12-12 09:44:02"
+      }
+    }
+  },
+  {
+    "id": "27600001",
+    "dep": "27",
+    "enseigne": "Auchan",
+    "adresse": "26, Avenue Jean Jaurès",
+    "cp": "27600",
+    "ville": "GAILLON",
+    "latitude": 49.156,
+    "longitude": 1.345,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.921",
+        "maj": "2026-12-21 12:13:31"
+      },
+      "E85": {
+        "valeur": "0.901",
+        "maj": "2026-12-10 12:08:19"
+      },
+      "E10": {
+        "valeur": "1.858",
+        "maj": "2026-12-22 12:21:02"
+      },
+      "SP98": {
+        "valeur": "1.978",
+        "maj": "2026-12-22 12:21:03"
+      }
+    }
+  },
+  {
+    "id": "27320001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "LA POTINIERE",
+    "cp": "27320",
+    "ville": "NONANCOURT",
+    "latitude": 48.764,
+    "longitude": 1.215,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.969",
+        "maj": "2026-12-15 12:38:22"
+      },
+      "E85": {
+        "valeur": "0.949",
+        "maj": "2026-12-15 08:30:22"
+      },
+      "E10": {
+        "valeur": "1.899",
+        "maj": "2026-12-15 12:38:22"
+      },
+      "SP98": {
+        "valeur": "1.979",
+        "maj": "2026-12-15 12:38:22"
+      }
+    }
+  },
+  {
+    "id": "27000007",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Rue d'Aviron",
+    "cp": "27000",
+    "ville": "Évreux",
+    "latitude": 49.042,
+    "longitude": 1.129,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.871",
+        "maj": "2026-12-18 14:43:00"
+      },
+      "SP95": {
+        "valeur": "1.899",
+        "maj": "2026-12-18 14:43:00"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-11-30 13:17:29"
+      }
+    }
+  },
+  {
+    "id": "27201001",
+    "dep": "27",
+    "enseigne": "Leclerc",
+    "adresse": "Boulevard Jean Jaurès",
+    "cp": "27200",
+    "ville": "Vernon",
+    "latitude": 49.095,
+    "longitude": 1.466,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.878",
+        "maj": "2026-12-19 09:30:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-19 09:30:00"
+      },
+      "E10": {
+        "valeur": "1.874",
+        "maj": "2026-12-19 09:30:00"
+      },
+      "SP98": {
+        "valeur": "1.980",
+        "maj": "2026-12-19 09:30:00"
+      }
+    }
+  },
+  {
+    "id": "27210010",
+    "dep": "27",
+    "enseigne": "Avia",
+    "adresse": "930 Rue Louis Gilliain",
+    "cp": "27210",
+    "ville": "Beuzeville",
+    "latitude": 49.346577,
+    "longitude": 0.35640099999999997,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.989",
+        "maj": "2026-12-16 20:49:34"
+      },
+      "E10": {
+        "valeur": "1.968",
+        "maj": "2026-12-22 17:23:06"
+      },
+      "SP98": {
+        "valeur": "2.167",
+        "maj": "2026-12-08 19:00:23"
+      }
+    }
+  },
+  {
+    "id": "27370002",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Route du Neubourg",
+    "cp": "27370",
+    "ville": "SAINT-PIERRE-DES-FLEURS",
+    "latitude": 49.248,
+    "longitude": 0.963,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.849",
+        "maj": "2026-12-18 08:43:13"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-04 08:47:17"
+      },
+      "E10": {
+        "valeur": "1.809",
+        "maj": "2026-12-18 08:43:13"
+      },
+      "SP98": {
+        "valeur": "1.939",
+        "maj": "2026-12-18 08:43:13"
+      }
+    }
+  },
+  {
+    "id": "27500003",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "RTE DE PONT AUDEMER",
+    "cp": "27500",
+    "ville": "Bourneville SAINT CROIX",
+    "latitude": 49.39,
+    "longitude": 0.612,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.863",
+        "maj": "2026-12-22 23:59:00"
+      },
+      "E85": {
+        "valeur": "0.895",
+        "maj": "2026-12-22 23:59:00"
+      },
+      "E10": {
+        "valeur": "1.826",
+        "maj": "2026-12-22 23:59:00"
+      },
+      "SP98": {
+        "valeur": "1.936",
+        "maj": "2026-12-22 23:59:00"
+      }
+    }
+  },
+  {
+    "id": "27150001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "ZA PORTE ROUGE",
+    "cp": "27150",
+    "ville": "Étrépagny",
+    "latitude": 49.30204,
+    "longitude": 1.62797,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.854",
+        "maj": "2026-12-17 15:41:56"
+      },
+      "E10": {
+        "valeur": "1.815",
+        "maj": "2026-12-17 15:41:57"
+      },
+      "SP98": {
+        "valeur": "1.896",
+        "maj": "2026-12-17 15:41:57"
+      }
+    }
+  },
+  {
+    "id": "27120001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "113 RUE ISAMBARD",
+    "cp": "27120",
+    "ville": "PACY-SUR-EURE",
+    "latitude": 49.01485,
+    "longitude": 1.38463,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.879",
+        "maj": "2026-12-21 08:26:07"
+      },
+      "E10": {
+        "valeur": "1.869",
+        "maj": "2026-12-21 08:26:07"
+      },
+      "SP98": {
+        "valeur": "1.959",
+        "maj": "2026-12-21 08:26:08"
+      }
+    }
+  },
+  {
+    "id": "27170002",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "Route de Beaumont",
+    "cp": "27170",
+    "ville": "Beaumont-le-Roger",
+    "latitude": 49.07996,
+    "longitude": 0.76752,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.929",
+        "maj": "2026-12-19 09:30:04"
+      },
+      "E85": {
+        "valeur": "0.809",
+        "maj": "2026-12-04 07:59:05"
+      },
+      "E10": {
+        "valeur": "1.889",
+        "maj": "2026-12-22 05:46:27"
+      },
+      "SP98": {
+        "valeur": "1.969",
+        "maj": "2026-12-19 09:30:04"
+      }
+    }
+  },
+  {
+    "id": "27930001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "13 AVENUE JEAN MOULIN",
+    "cp": "27190",
+    "ville": "CONCHES-EN-OUCHE",
+    "latitude": 48.95738,
+    "longitude": 0.93543,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.969",
+        "maj": "2026-12-18 10:09:42"
+      },
+      "E10": {
+        "valeur": "1.899",
+        "maj": "2026-12-02 10:09:36"
+      },
+      "SP98": {
+        "valeur": "1.959",
+        "maj": "2026-12-18 10:09:43"
+      }
+    }
+  },
+  {
+    "id": "27230004",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "16 route de Lieurey",
+    "cp": "27230",
+    "ville": "Thiberville",
+    "latitude": 49.14119,
+    "longitude": 0.45759,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.990",
+        "maj": "2026-11-27 09:47:41"
+      },
+      "E85": {
+        "valeur": "0.870",
+        "maj": "2026-11-02 08:34:01"
+      },
+      "E10": {
+        "valeur": "1.900",
+        "maj": "2026-11-27 09:47:41"
+      },
+      "SP98": {
+        "valeur": "1.960",
+        "maj": "2026-11-27 09:47:41"
+      }
+    }
+  },
+  {
+    "id": "27310008",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "405 RUE DES PORTES",
+    "cp": "27310",
+    "ville": "Bourg-Achard",
+    "latitude": 49.35616,
+    "longitude": 0.81525,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.919",
+        "maj": "2026-12-16 09:24:07"
+      },
+      "SP95": {
+        "valeur": "1.909",
+        "maj": "2026-12-16 09:24:07"
+      },
+      "SP98": {
+        "valeur": "1.949",
+        "maj": "2026-12-16 09:24:07"
+      }
+    }
+  },
+  {
+    "id": "27500002",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "Rue de l'Étang",
+    "cp": "27500",
+    "ville": "PONT-AUDEMER",
+    "latitude": 49.35455,
+    "longitude": 0.49919,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.999",
+        "maj": "2026-11-30 09:02:56"
+      },
+      "E10": {
+        "valeur": "1.899",
+        "maj": "2026-11-30 09:02:56"
+      },
+      "SP98": {
+        "valeur": "1.988",
+        "maj": "2026-11-30 09:02:56"
+      }
+    }
+  },
+  {
+    "id": "27560001",
+    "dep": "27",
+    "enseigne": "Carrefour Contact",
+    "adresse": "210, rue de la Croix Vignon",
+    "cp": "27560",
+    "ville": "LIEUREY",
+    "latitude": 49.22543,
+    "longitude": 0.49758,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.959",
+        "maj": "2026-12-14 09:12:13"
+      },
+      "SP95": {
+        "valeur": "1.929",
+        "maj": "2026-12-14 09:12:14"
+      },
+      "SP98": {
+        "valeur": "1.969",
+        "maj": "2026-12-14 09:12:14"
+      }
+    }
+  },
+  {
+    "id": "27800001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "Rue des Martyres",
+    "cp": "27800",
+    "ville": "BRIONNE",
+    "latitude": 49.19994,
+    "longitude": 0.71362,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.839",
+        "maj": "2026-12-22 15:47:30"
+      },
+      "E85": {
+        "valeur": "0.858",
+        "maj": "2026-11-26 14:44:58"
+      },
+      "E10": {
+        "valeur": "1.839",
+        "maj": "2026-12-16 15:40:14"
+      },
+      "SP98": {
+        "valeur": "1.945",
+        "maj": "2026-12-16 15:40:15"
+      }
+    }
+  },
+  {
+    "id": "27500001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "Avenue de l'Europe",
+    "cp": "27500",
+    "ville": "PONT-AUDEMER",
+    "latitude": 49.35011,
+    "longitude": 0.53196,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.849",
+        "maj": "2026-12-16 09:22:31"
+      },
+      "E10": {
+        "valeur": "1.849",
+        "maj": "2026-12-04 09:04:05"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-04 09:04:05"
+      }
+    }
+  },
+  {
+    "id": "27240001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "ROUTE DE VERNEUIL",
+    "cp": "27240",
+    "ville": "MESNILS SUR ITON",
+    "latitude": 48.865,
+    "longitude": 1.07,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.929",
+        "maj": "2026-12-22 10:49:13"
+      },
+      "E10": {
+        "valeur": "1.869",
+        "maj": "2026-12-22 10:49:14"
+      },
+      "SP98": {
+        "valeur": "1.949",
+        "maj": "2026-12-22 10:49:14"
+      }
+    }
+  },
+  {
+    "id": "27000003",
+    "dep": "27",
+    "enseigne": "Système U",
+    "adresse": "rue Lépouzé",
+    "cp": "27000",
+    "ville": "ÉVREUX",
+    "latitude": 49.02709,
+    "longitude": 1.1555,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.902",
+        "maj": "2026-12-22 10:58:39"
+      },
+      "E85": {
+        "valeur": "0.897",
+        "maj": "2026-12-07 12:42:37"
+      },
+      "E10": {
+        "valeur": "1.849",
+        "maj": "2026-12-14 11:16:43"
+      },
+      "SP98": {
+        "valeur": "1.950",
+        "maj": "2026-12-07 12:42:38"
+      }
+    }
+  },
+  {
+    "id": "27910001",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "RUE DES CANADIENS",
+    "cp": "27910",
+    "ville": "PERRIERS-SUR-ANDELLE",
+    "latitude": 49.412275533603996,
+    "longitude": 1.3680366328892999,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.899",
+        "maj": "2026-12-16 10:59:57"
+      },
+      "E10": {
+        "valeur": "1.859",
+        "maj": "2026-12-16 10:59:57"
+      },
+      "SP98": {
+        "valeur": "1.999",
+        "maj": "2026-12-16 10:59:57"
+      }
+    }
+  },
+  {
+    "id": "27400001",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Le Becquet, Avenue des Peupliers",
+    "cp": "27400",
+    "ville": "LOUVIERS",
+    "latitude": 49.209,
+    "longitude": 1.183,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.839",
+        "maj": "2026-12-22 08:10:52"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-03 13:18:26"
+      },
+      "E10": {
+        "valeur": "1.799",
+        "maj": "2026-12-21 06:38:45"
+      },
+      "SP98": {
+        "valeur": "1.909",
+        "maj": "2026-12-21 06:38:45"
+      }
+    }
+  },
+  {
+    "id": "27380004",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "LES PRES DE LA BOUVERIE",
+    "cp": "27380",
+    "ville": "CHARLEVAL",
+    "latitude": 49.370708458391995,
+    "longitude": 1.386894420348,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.989",
+        "maj": "2026-12-19 08:26:02"
+      },
+      "E10": {
+        "valeur": "1.909",
+        "maj": "2026-12-19 08:26:03"
+      },
+      "SP98": {
+        "valeur": "1.999",
+        "maj": "2026-12-19 08:26:03"
+      }
+    }
+  },
+  {
+    "id": "27290001",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "LIEUDIT PONT JOLY CD47",
+    "cp": "27290",
+    "ville": "Saint-Philbert-sur-Risle",
+    "latitude": 49.29473,
+    "longitude": 0.65939,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.849",
+        "maj": "2026-12-16 08:30:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-09 08:30:00"
+      },
+      "E10": {
+        "valeur": "1.829",
+        "maj": "2026-12-16 08:30:00"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-16 08:30:00"
+      }
+    }
+  },
+  {
+    "id": "27000008",
+    "dep": "27",
+    "enseigne": "TotalEnergies Access",
+    "adresse": "BD. DE NORMANDIE",
+    "cp": "27000",
+    "ville": "EVREUX",
+    "latitude": 49.021,
+    "longitude": 1.138,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.831",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E10": {
+        "valeur": "1.841",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.961",
+        "maj": "2026-12-23 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "27500004",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Route de Bernay",
+    "cp": "27500",
+    "ville": "PONT-AUDEMER",
+    "latitude": 49.347,
+    "longitude": 0.523,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.849",
+        "maj": "2026-12-15 07:15:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-09 07:15:00"
+      },
+      "GPLc": {
+        "valeur": "1.049",
+        "maj": "2026-07-16 09:22:10"
+      },
+      "E10": {
+        "valeur": "1.829",
+        "maj": "2026-12-15 07:15:00"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-02 07:15:00"
+      }
+    }
+  },
+  {
+    "id": "27400012",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "7 rue du Carbonnier",
+    "cp": "27400",
+    "ville": "La Haye-Malherbe",
+    "latitude": 49.222915495753,
+    "longitude": 1.0629317665438,
+    "carburants": {
+      "SP95": {
+        "valeur": "1.990",
+        "maj": "2026-12-04 18:10:03"
+      }
+    }
+  },
+  {
+    "id": "27930005",
+    "dep": "27",
+    "enseigne": "Leclerc",
+    "adresse": "RN 154 Caër",
+    "cp": "27930",
+    "ville": "Normanville",
+    "latitude": 49.06757,
+    "longitude": 1.17164,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.838",
+        "maj": "2026-12-22 08:40:33"
+      },
+      "SP95": {
+        "valeur": "1.898",
+        "maj": "2026-12-22 08:40:34"
+      },
+      "E10": {
+        "valeur": "1.843",
+        "maj": "2026-12-22 08:40:34"
+      },
+      "SP98": {
+        "valeur": "1.943",
+        "maj": "2026-12-22 08:40:34"
+      }
+    }
+  },
+  {
+    "id": "27950001",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "RN 15",
+    "cp": "27950",
+    "ville": "la chapelle de longueville",
+    "latitude": 49.11,
+    "longitude": 1.451,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.870",
+        "maj": "2026-12-23 06:13:29"
+      },
+      "E10": {
+        "valeur": "1.866",
+        "maj": "2026-12-23 06:13:29"
+      }
+    }
+  },
+  {
+    "id": "27130002",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "228 Rue Robert Zaigue",
+    "cp": "27130",
+    "ville": "VERNEUIL-SUR-AVRE",
+    "latitude": 48.747,
+    "longitude": 0.929,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.823",
+        "maj": "2026-12-22 08:44:25"
+      },
+      "E10": {
+        "valeur": "1.788",
+        "maj": "2026-12-22 08:44:26"
+      },
+      "SP98": {
+        "valeur": "1.898",
+        "maj": "2026-12-22 08:44:26"
+      }
+    }
+  },
+  {
+    "id": "27150003",
+    "dep": "27",
+    "enseigne": "Système U",
+    "adresse": "RUELLE SAINT MARTIN",
+    "cp": "27150",
+    "ville": "ETREPAGNY",
+    "latitude": 49.306,
+    "longitude": 1.613,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.854",
+        "maj": "2026-12-18 10:03:33"
+      },
+      "SP95": {
+        "valeur": "1.910",
+        "maj": "2026-12-18 10:03:33"
+      },
+      "E10": {
+        "valeur": "1.815",
+        "maj": "2026-12-18 10:03:33"
+      },
+      "SP98": {
+        "valeur": "1.948",
+        "maj": "2026-12-18 10:03:33"
+      }
+    }
+  },
+  {
+    "id": "27170003",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "2 route Nationale 13",
+    "cp": "27170",
+    "ville": "Écardenville-la-Campagne",
+    "latitude": 49.123,
+    "longitude": 0.848,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.804",
+        "maj": "2026-12-22 07:35:16"
+      },
+      "SP98": {
+        "valeur": "1.909",
+        "maj": "2026-12-19 08:14:56"
+      }
+    }
+  },
+  {
+    "id": "27310005",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "530 RUE DU DOCTEUR DUVRAC",
+    "cp": "27310",
+    "ville": "BOURG ACHARD",
+    "latitude": 49.361,
+    "longitude": 0.817,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.879",
+        "maj": "2026-12-22 00:05:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-05 00:07:00"
+      },
+      "E10": {
+        "valeur": "1.829",
+        "maj": "2026-12-23 00:05:00"
+      },
+      "SP98": {
+        "valeur": "1.939",
+        "maj": "2026-12-23 00:05:00"
+      }
+    }
+  },
+  {
+    "id": "27800002",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "65 Rue Saint-Denis",
+    "cp": "27800",
+    "ville": "BRIONNE",
+    "latitude": 49.19411,
+    "longitude": 0.71471,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.823",
+        "maj": "2026-12-22 20:00:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-16 08:30:34"
+      },
+      "E10": {
+        "valeur": "1.818",
+        "maj": "2026-12-22 09:01:13"
+      },
+      "SP98": {
+        "valeur": "1.939",
+        "maj": "2026-12-22 09:01:14"
+      }
+    }
+  },
+  {
+    "id": "27210013",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "273 Rue Albert SOREL",
+    "cp": "27210",
+    "ville": "BEUZEVILLE",
+    "latitude": 49.347041,
+    "longitude": 0.33722199999999997,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.979",
+        "maj": "2026-12-10 13:52:27"
+      },
+      "SP95": {
+        "valeur": "1.999",
+        "maj": "2026-12-10 13:52:27"
+      },
+      "SP98": {
+        "valeur": "1.999",
+        "maj": "2026-12-10 13:52:27"
+      }
+    }
+  },
+  {
+    "id": "27300006",
+    "dep": "27",
+    "enseigne": "TotalEnergies Access",
+    "adresse": "RD 613 - CARREFOUR DE MALBROUCK",
+    "cp": "27300",
+    "ville": "CARSIX",
+    "latitude": 49.155,
+    "longitude": 0.673,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.822",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E85": {
+        "valeur": "0.884",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E10": {
+        "valeur": "1.814",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.934",
+        "maj": "2026-12-23 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "27260002",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "Route de Lisieux",
+    "cp": "27260",
+    "ville": "CORMEILLES",
+    "latitude": 49.24309,
+    "longitude": 0.37985,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.945",
+        "maj": "2026-12-17 11:38:52"
+      },
+      "E10": {
+        "valeur": "1.859",
+        "maj": "2026-12-17 11:38:52"
+      },
+      "SP98": {
+        "valeur": "1.979",
+        "maj": "2026-12-17 11:38:52"
+      }
+    }
+  },
+  {
+    "id": "27400007",
+    "dep": "27",
+    "enseigne": "Esso",
+    "adresse": "Autoroute A13 - Aire de Vironvay Sud",
+    "cp": "27400",
+    "ville": "Vironvay",
+    "latitude": 49.206,
+    "longitude": 1.218,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.110",
+        "maj": "2026-12-19 11:21:45"
+      },
+      "GPLc": {
+        "valeur": "1.152",
+        "maj": "2026-12-19 11:21:45"
+      },
+      "E10": {
+        "valeur": "1.999",
+        "maj": "2026-12-19 11:21:45"
+      },
+      "SP98": {
+        "valeur": "2.079",
+        "maj": "2026-12-19 11:21:45"
+      }
+    }
+  },
+  {
+    "id": "27160001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "route de Conches",
+    "cp": "27160",
+    "ville": "Breteuil",
+    "latitude": 48.84481,
+    "longitude": 0.91638,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.949",
+        "maj": "2026-12-21 15:16:49"
+      },
+      "SP95": {
+        "valeur": "1.949",
+        "maj": "2026-12-21 15:16:49"
+      },
+      "E10": {
+        "valeur": "1.869",
+        "maj": "2026-12-21 15:16:50"
+      },
+      "SP98": {
+        "valeur": "1.959",
+        "maj": "2026-12-21 15:16:50"
+      }
+    }
+  },
+  {
+    "id": "27950002",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Rue des Prés",
+    "cp": "27950",
+    "ville": "SAINT-MARCEL",
+    "latitude": 49.10324,
+    "longitude": 1.45322,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.878",
+        "maj": "2026-12-19 10:01:27"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-18 10:02:21"
+      },
+      "E10": {
+        "valeur": "1.874",
+        "maj": "2026-12-19 10:01:27"
+      },
+      "SP98": {
+        "valeur": "1.980",
+        "maj": "2026-12-18 10:02:21"
+      }
+    }
+  },
+  {
+    "id": "27700004",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "rue Planches",
+    "cp": "27700",
+    "ville": "Les Andelys",
+    "latitude": 49.24865,
+    "longitude": 1.43769,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.895",
+        "maj": "2026-12-18 08:00:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-18 08:00:00"
+      },
+      "E10": {
+        "valeur": "1.856",
+        "maj": "2026-12-18 08:00:00"
+      },
+      "SP98": {
+        "valeur": "1.969",
+        "maj": "2026-12-18 08:00:00"
+      }
+    }
+  },
+  {
+    "id": "27460001",
+    "dep": "27",
+    "enseigne": "Système U",
+    "adresse": "ROUTE DE LYONS",
+    "cp": "27460",
+    "ville": "IGOVILLE",
+    "latitude": 49.319,
+    "longitude": 1.157,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.849",
+        "maj": "2026-12-16 01:00:00"
+      },
+      "SP95": {
+        "valeur": "1.929",
+        "maj": "2026-12-16 01:00:00"
+      },
+      "E85": {
+        "valeur": "0.909",
+        "maj": "2026-10-07 01:00:00"
+      },
+      "GPLc": {
+        "valeur": "1.049",
+        "maj": "2026-12-08 09:14:46"
+      },
+      "E10": {
+        "valeur": "1.859",
+        "maj": "2026-12-16 01:00:00"
+      }
+    }
+  },
+  {
+    "id": "27620002",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "ROUTE DE FOURGES",
+    "cp": "27620",
+    "ville": "GASNY",
+    "latitude": 49.09375,
+    "longitude": 1.60616,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.878",
+        "maj": "2026-12-19 09:52:22"
+      },
+      "E10": {
+        "valeur": "1.874",
+        "maj": "2026-12-19 09:52:22"
+      },
+      "SP98": {
+        "valeur": "1.980",
+        "maj": "2026-12-19 09:52:22"
+      }
+    }
+  },
+  {
+    "id": "27140002",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "30 Rue du Bouloir",
+    "cp": "27140",
+    "ville": "GISORS",
+    "latitude": 49.27849,
+    "longitude": 1.7865,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.879",
+        "maj": "2026-12-18 08:15:26"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-18 08:15:26"
+      },
+      "E10": {
+        "valeur": "1.835",
+        "maj": "2026-12-18 08:15:27"
+      },
+      "SP98": {
+        "valeur": "1.958",
+        "maj": "2026-12-18 08:15:27"
+      }
+    }
+  },
+  {
+    "id": "27780001",
+    "dep": "27",
+    "enseigne": "Système U",
+    "adresse": "15 ZA Champ Grenelle",
+    "cp": "27780",
+    "ville": "Garennes sur Eure",
+    "latitude": 48.913283,
+    "longitude": 1.444375,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.833",
+        "maj": "2026-12-21 16:11:32"
+      },
+      "E85": {
+        "valeur": "0.858",
+        "maj": "2026-12-21 16:11:32"
+      },
+      "E10": {
+        "valeur": "1.829",
+        "maj": "2026-12-21 16:11:32"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-21 16:11:32"
+      }
+    }
+  },
+  {
+    "id": "27250002",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Za Du, Le Petit Hanoy",
+    "cp": "27250",
+    "ville": "Rugles",
+    "latitude": 48.818,
+    "longitude": 0.7,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.839",
+        "maj": "2026-12-21 08:13:57"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-15 08:27:57"
+      },
+      "E10": {
+        "valeur": "1.802",
+        "maj": "2026-12-21 08:13:57"
+      },
+      "SP98": {
+        "valeur": "1.917",
+        "maj": "2026-12-21 08:13:57"
+      }
+    }
+  },
+  {
+    "id": "27100003",
+    "dep": "27",
+    "enseigne": "Auchan supermarché",
+    "adresse": "Place des 4 Saisons",
+    "cp": "27100",
+    "ville": "Val-de-Reuil",
+    "latitude": 49.271,
+    "longitude": 1.207,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.920",
+        "maj": "2026-12-22 11:12:06"
+      },
+      "E85": {
+        "valeur": "0.837",
+        "maj": "2026-12-22 11:12:06"
+      },
+      "GPLc": {
+        "valeur": "1.049",
+        "maj": "2026-12-22 11:12:07"
+      },
+      "E10": {
+        "valeur": "1.844",
+        "maj": "2026-12-22 11:12:07"
+      },
+      "SP98": {
+        "valeur": "1.932",
+        "maj": "2026-12-22 11:12:07"
+      }
+    }
+  },
+  {
+    "id": "27670006",
+    "dep": "27",
+    "enseigne": "Auchan supermarché",
+    "adresse": "Les Genêts, Rue de Bourgtheroulde, RN 313, 27670",
+    "cp": "27670",
+    "ville": "Bosroumois",
+    "latitude": 49.297864101449996,
+    "longitude": 0.9000125375345001,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.884",
+        "maj": "2026-12-21 11:58:46"
+      },
+      "E85": {
+        "valeur": "0.849",
+        "maj": "2026-11-10 10:19:19"
+      },
+      "E10": {
+        "valeur": "1.843",
+        "maj": "2026-12-16 12:31:54"
+      },
+      "SP98": {
+        "valeur": "1.935",
+        "maj": "2026-12-16 12:31:55"
+      }
+    }
+  },
+  {
+    "id": "27600006",
+    "dep": "27",
+    "enseigne": "TotalEnergies Access",
+    "adresse": "15 Rue de la Côté des Sables",
+    "cp": "27600",
+    "ville": "GAILLON",
+    "latitude": 49.153,
+    "longitude": 1.366,
+    "carburants": {
+      "E85": {
+        "valeur": "0.901",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E10": {
+        "valeur": "1.856",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.976",
+        "maj": "2026-12-23 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "27500005",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "7 RUE DU GENERAL KOENIG",
+    "cp": "27500",
+    "ville": "Pont-Audemer",
+    "latitude": 49.349,
+    "longitude": 0.528,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.849",
+        "maj": "2026-12-15 07:15:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-09 07:15:00"
+      },
+      "E10": {
+        "valeur": "1.829",
+        "maj": "2026-12-15 07:15:00"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-02 07:15:00"
+      }
+    }
+  },
+  {
+    "id": "27190002",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Rue Eugène Pottier",
+    "cp": "27190",
+    "ville": "Conches-en-Ouche",
+    "latitude": 48.95539,
+    "longitude": 0.94693999999999,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.829",
+        "maj": "2026-12-21 14:01:44"
+      },
+      "SP95": {
+        "valeur": "1.889",
+        "maj": "2026-12-21 14:01:44"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-06 09:04:50"
+      },
+      "E10": {
+        "valeur": "1.819",
+        "maj": "2026-12-21 14:01:44"
+      },
+      "SP98": {
+        "valeur": "1.939",
+        "maj": "2026-12-21 14:01:44"
+      }
+    }
+  },
+  {
+    "id": "27120002",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "rue du 18 Juin 40",
+    "cp": "27120",
+    "ville": "Pacy-sur-Eure",
+    "latitude": 49.01,
+    "longitude": 1.397,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.879",
+        "maj": "2026-12-19 16:27:47"
+      },
+      "SP95": {
+        "valeur": "1.889",
+        "maj": "2026-12-19 16:27:47"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-19 16:27:47"
+      },
+      "GPLc": {
+        "valeur": "0.999",
+        "maj": "2026-10-16 13:14:09"
+      },
+      "E10": {
+        "valeur": "1.869",
+        "maj": "2026-12-19 16:27:47"
+      },
+      "SP98": {
+        "valeur": "1.959",
+        "maj": "2026-12-19 16:27:48"
+      }
+    }
+  },
+  {
+    "id": "27670005",
+    "dep": "27",
+    "enseigne": "TotalEnergies Contact",
+    "adresse": "18 Rue des Canadiens",
+    "cp": "27670",
+    "ville": "Saint-Ouen-du-Tilleul",
+    "latitude": 49.293,
+    "longitude": 0.955,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.841",
+        "maj": "2026-12-22 23:31:33"
+      },
+      "SP95": {
+        "valeur": "1.806",
+        "maj": "2026-12-22 23:31:33"
+      },
+      "GPLc": {
+        "valeur": "1.010",
+        "maj": "2026-12-17 16:13:49"
+      },
+      "E10": {
+        "valeur": "1.806",
+        "maj": "2026-12-22 23:31:33"
+      },
+      "SP98": {
+        "valeur": "1.916",
+        "maj": "2026-12-22 23:31:33"
+      }
+    }
+  },
+  {
+    "id": "27310009",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "A13 - AIRE DE BOSGOUET NORD",
+    "cp": "27310",
+    "ville": "Bosgouet",
+    "latitude": 49.36118,
+    "longitude": 0.8644569999999999,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.099",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E85": {
+        "valeur": "1.059",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E10": {
+        "valeur": "1.990",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-23 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "27140004",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "RN10 CC des Templiers",
+    "cp": "27140",
+    "ville": "GISORS",
+    "latitude": 49.276,
+    "longitude": 1.762,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.862",
+        "maj": "2026-12-22 12:00:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-03 08:46:05"
+      },
+      "GPLc": {
+        "valeur": "1.215",
+        "maj": "2026-07-04 20:00:00"
+      },
+      "E10": {
+        "valeur": "1.830",
+        "maj": "2026-12-21 07:27:15"
+      },
+      "SP98": {
+        "valeur": "1.945",
+        "maj": "2026-12-18 12:00:00"
+      }
+    }
+  },
+  {
+    "id": "27350003",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "Route de Médine",
+    "cp": "27350",
+    "ville": "Valletot",
+    "latitude": 49.371,
+    "longitude": 0.629,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.841",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E10": {
+        "valeur": "1.821",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.931",
+        "maj": "2026-12-23 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "27110002",
+    "dep": "27",
+    "enseigne": "Leclerc",
+    "adresse": "Route de Louviers",
+    "cp": "27110",
+    "ville": "Le Neubourg",
+    "latitude": 49.149,
+    "longitude": 0.919,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.820",
+        "maj": "2026-12-22 08:06:00"
+      },
+      "E10": {
+        "valeur": "1.811",
+        "maj": "2026-12-22 08:06:00"
+      },
+      "SP98": {
+        "valeur": "1.910",
+        "maj": "2026-12-22 08:06:00"
+      }
+    }
+  },
+  {
+    "id": "27810001",
+    "dep": "27",
+    "enseigne": "Carrefour Contact",
+    "adresse": "90 route de dreux",
+    "cp": "27810",
+    "ville": "Marcilly Sur Eure",
+    "latitude": 48.817,
+    "longitude": 1.34412,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.879",
+        "maj": "2026-12-17 08:56:19"
+      },
+      "SP95": {
+        "valeur": "1.889",
+        "maj": "2026-12-17 08:56:20"
+      },
+      "E85": {
+        "valeur": "0.819",
+        "maj": "2026-12-17 08:56:20"
+      }
+    }
+  },
+  {
+    "id": "27930008",
+    "dep": "27",
+    "enseigne": "TotalEnergies Access",
+    "adresse": "44 BIS AVENUE ARISTIDE BRIAND",
+    "cp": "27930",
+    "ville": "GRAVIGNY",
+    "latitude": 49.044,
+    "longitude": 1.161,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.831",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E85": {
+        "valeur": "0.909",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "E10": {
+        "valeur": "1.841",
+        "maj": "2026-12-23 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.961",
+        "maj": "2026-12-23 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "27520001",
+    "dep": "27",
+    "enseigne": "Carrefour Contact",
+    "adresse": "300 Chemin Vautier",
+    "cp": "27520",
+    "ville": "BOURGTHEROULDE-INFREVILLE",
+    "latitude": 49.29109,
+    "longitude": 0.87538,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.899",
+        "maj": "2026-12-15 06:55:36"
+      },
+      "SP95": {
+        "valeur": "1.879",
+        "maj": "2026-12-15 06:55:36"
+      },
+      "E85": {
+        "valeur": "0.849",
+        "maj": "2026-11-14 09:12:08"
+      }
+    }
+  },
+  {
+    "id": "27130005",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "RN12 Route de Montagne",
+    "cp": "27130",
+    "ville": "VERNEUIL-SUR-AVRE",
+    "latitude": 48.733,
+    "longitude": 0.921,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.849",
+        "maj": "2026-12-22 09:10:53"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-03 09:19:52"
+      },
+      "GPLc": {
+        "valeur": "0.999",
+        "maj": "2026-09-24 09:09:03"
+      },
+      "E10": {
+        "valeur": "1.799",
+        "maj": "2026-12-22 09:10:53"
+      },
+      "SP98": {
+        "valeur": "1.899",
+        "maj": "2026-12-22 09:10:53"
+      }
+    }
+  },
+  {
+    "id": "27130001",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "ZA PONT ROUGE",
+    "cp": "27130",
+    "ville": "VERNEUIL-SUR-AVRE",
+    "latitude": 48.74935,
+    "longitude": 0.93074,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.879",
+        "maj": "2026-12-22 10:07:00"
+      },
+      "E10": {
+        "valeur": "1.829",
+        "maj": "2026-12-22 10:07:00"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-22 10:07:00"
+      }
+    }
+  },
+  {
+    "id": "27120003",
+    "dep": "27",
+    "enseigne": "Système U",
+    "adresse": "71 Rue Marcel Moisson",
+    "cp": "27120",
+    "ville": "Saint-Aquilin-de-Pacy",
+    "latitude": 49.013,
+    "longitude": 1.378,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.879",
+        "maj": "2026-12-18 07:03:52"
+      },
+      "E85": {
+        "valeur": "0.859",
+        "maj": "2026-12-18 07:03:52"
+      },
+      "E10": {
+        "valeur": "1.869",
+        "maj": "2026-12-18 07:03:52"
+      },
+      "SP98": {
+        "valeur": "1.959",
+        "maj": "2026-12-18 07:03:53"
+      }
+    }
+  },
+  {
+    "id": "27700007",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "50 AVENUE DE LA REPUBLIQUE",
+    "cp": "27700",
+    "ville": "LES ANDELYS",
+    "latitude": 49.24475,
+    "longitude": 1.41007,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.915",
+        "maj": "2026-12-15 08:35:58"
+      },
+      "E10": {
+        "valeur": "1.879",
+        "maj": "2026-12-15 08:35:58"
+      },
+      "SP98": {
+        "valeur": "1.970",
+        "maj": "2026-12-16 08:29:01"
+      }
+    }
+  },
+  {
+    "id": "27400011",
+    "dep": "27",
+    "enseigne": "Dyneff",
+    "adresse": "A13 Aire De Vironvay Nord",
+    "cp": "27400",
+    "ville": "Vironvay",
+    "latitude": 49.211384,
+    "longitude": 1.220037,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.001",
+        "maj": "2026-12-22 14:00:00"
+      },
+      "E85": {
+        "valeur": "1.009",
+        "maj": "2026-12-22 14:00:00"
+      },
+      "GPLc": {
+        "valeur": "1.161",
+        "maj": "2026-12-22 14:00:00"
+      },
+      "E10": {
+        "valeur": "1.978",
+        "maj": "2026-12-22 14:00:00"
+      },
+      "SP98": {
+        "valeur": "2.087",
+        "maj": "2026-12-22 14:00:00"
+      }
+    }
+  },
+  {
+    "id": "27404001",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "4 place jean jaures",
+    "cp": "27400",
+    "ville": "LOUVIERS",
+    "latitude": 49.21,
+    "longitude": 1.17,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.821",
+        "maj": "2026-12-22 09:15:43"
+      },
+      "GPLc": {
+        "valeur": "1.010",
+        "maj": "2026-12-22 09:15:43"
+      },
+      "E10": {
+        "valeur": "1.798",
+        "maj": "2026-12-22 09:15:43"
+      },
+      "SP98": {
+        "valeur": "1.908",
+        "maj": "2026-12-22 09:15:43"
+      }
+    }
+  },
+  {
+    "id": "27000004",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "1 Rue de Fauville",
+    "cp": "27000",
+    "ville": "ÉVREUX",
+    "latitude": 49.02379,
+    "longitude": 1.17388,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.950",
+        "maj": "2026-12-21 19:30:00"
+      },
+      "E10": {
+        "valeur": "1.940",
+        "maj": "2026-12-21 19:30:00"
+      },
+      "SP98": {
+        "valeur": "1.950",
+        "maj": "2026-12-16 09:45:24"
+      }
+    }
+  },
+  {
+    "id": "27210014",
+    "dep": "27",
+    "enseigne": "Avia",
+    "adresse": "Aire de Beuzeville Sud - A13",
+    "cp": "27210",
+    "ville": "BEUZEVILLE",
+    "latitude": 49.320750604219995,
+    "longitude": 0.3210725634038,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.159",
+        "maj": "2026-12-15 06:00:00"
+      },
+      "E10": {
+        "valeur": "2.029",
+        "maj": "2026-12-16 06:00:00"
+      },
+      "SP98": {
+        "valeur": "2.129",
+        "maj": "2026-12-16 06:00:00"
+      }
+    }
+  },
+  {
+    "id": "27460003",
+    "dep": "27",
+    "enseigne": "Esso Express",
+    "adresse": "RN 15",
+    "cp": "27460",
+    "ville": "Igoville",
+    "latitude": 49.32,
+    "longitude": 1.156,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.175",
+        "maj": "2026-12-16 06:41:00"
+      },
+      "E10": {
+        "valeur": "1.868",
+        "maj": "2026-12-16 06:41:00"
+      },
+      "SP98": {
+        "valeur": "1.968",
+        "maj": "2026-12-16 06:41:00"
+      }
+    }
+  },
+  {
+    "id": "27310010",
+    "dep": "27",
+    "enseigne": "Leclerc",
+    "adresse": "aire de bosgouet sud",
+    "cp": "27310",
+    "ville": "Bosgouet",
+    "latitude": 49.361,
+    "longitude": 0.86,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.971",
+        "maj": "2026-12-22 09:47:23"
+      },
+      "E85": {
+        "valeur": "0.855",
+        "maj": "2026-12-22 09:51:35"
+      },
+      "GPLc": {
+        "valeur": "1.131",
+        "maj": "2026-12-22 09:47:24"
+      },
+      "E10": {
+        "valeur": "1.948",
+        "maj": "2026-12-22 09:47:24"
+      },
+      "SP98": {
+        "valeur": "2.057",
+        "maj": "2026-12-22 09:47:23"
+      }
+    }
+  },
+  {
+    "id": "27200004",
+    "dep": "27",
+    "enseigne": "Avia",
+    "adresse": "73 Avenue de Paris",
+    "cp": "27200",
+    "ville": "Vernon",
+    "latitude": 49.088,
+    "longitude": 1.494,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.069",
+        "maj": "2026-12-22 18:33:20"
+      },
+      "E85": {
+        "valeur": "0.995",
+        "maj": "2026-12-22 18:33:20"
+      },
+      "GPLc": {
+        "valeur": "1.119",
+        "maj": "2026-12-22 18:33:20"
+      },
+      "E10": {
+        "valeur": "1.999",
+        "maj": "2026-12-22 18:33:20"
+      },
+      "SP98": {
+        "valeur": "2.079",
+        "maj": "2026-12-22 18:33:20"
+      }
+    }
+  },
+  {
+    "id": "27406001",
+    "dep": "27",
+    "enseigne": "Leclerc",
+    "adresse": "RUE DES PRES",
+    "cp": "27400",
+    "ville": "INCARVILLE",
+    "latitude": 49.235,
+    "longitude": 1.183,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.820",
+        "maj": "2026-12-22 08:42:27"
+      },
+      "SP95": {
+        "valeur": "1.898",
+        "maj": "2026-12-21 08:39:46"
+      },
+      "E85": {
+        "valeur": "0.830",
+        "maj": "2026-12-21 08:39:46"
+      },
+      "E10": {
+        "valeur": "1.813",
+        "maj": "2026-12-22 08:49:07"
+      },
+      "SP98": {
+        "valeur": "1.898",
+        "maj": "2026-12-21 08:39:46"
+      }
+    }
+  },
+  {
+    "id": "27230006",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "2 Rue de Lisieux",
+    "cp": "27230",
+    "ville": "Thiberville",
+    "latitude": 49.136,
+    "longitude": 0.454,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.977",
+        "maj": "2026-12-09 09:52:13"
+      },
+      "SP98": {
+        "valeur": "1.949",
+        "maj": "2026-12-09 09:52:13"
+      }
+    }
+  },
+  {
+    "id": "27540001",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "17 Rue d'Ézy",
+    "cp": "27540",
+    "ville": "IVRY-LA-BATAILLE",
+    "latitude": 48.881,
+    "longitude": 1.46,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.833",
+        "maj": "2026-12-18 09:44:32"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-18 09:44:32"
+      },
+      "GPLc": {
+        "valeur": "0.999",
+        "maj": "2026-12-18 09:44:32"
+      },
+      "E10": {
+        "valeur": "1.815",
+        "maj": "2026-12-18 09:44:32"
+      },
+      "SP98": {
+        "valeur": "1.929",
+        "maj": "2026-12-18 09:44:33"
+      }
+    }
+  },
+  {
+    "id": "27009001",
+    "dep": "27",
+    "enseigne": "Carrefour",
+    "adresse": "Boulevard de Normandie",
+    "cp": "27000",
+    "ville": "EVREUX",
+    "latitude": 49.0217,
+    "longitude": 1.13619,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.899",
+        "maj": "2026-12-22 10:26:42"
+      },
+      "GPLc": {
+        "valeur": "1.094",
+        "maj": "2026-12-09 10:11:17"
+      },
+      "E10": {
+        "valeur": "1.844",
+        "maj": "2026-12-22 10:26:42"
+      },
+      "SP98": {
+        "valeur": "1.944",
+        "maj": "2026-12-22 10:26:42"
+      }
+    }
+  },
+  {
+    "id": "27610001",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "Route de Pont Saint-Pierre",
+    "cp": "27610",
+    "ville": "ROMILLY-SUR-ANDELLE",
+    "latitude": 49.335648413932,
+    "longitude": 1.2682411512799,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.845",
+        "maj": "2026-12-18 11:34:19"
+      },
+      "E85": {
+        "valeur": "0.840",
+        "maj": "2026-12-18 11:34:19"
+      },
+      "E10": {
+        "valeur": "1.849",
+        "maj": "2026-12-18 11:34:19"
+      },
+      "SP98": {
+        "valeur": "1.999",
+        "maj": "2026-12-18 11:34:19"
+      }
+    }
+  },
+  {
+    "id": "27370001",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "Rue de la République",
+    "cp": "27370",
+    "ville": "AMFREVILLE-LA-CAMPAGNE",
+    "latitude": 49.21,
+    "longitude": 0.937,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.804",
+        "maj": "2026-12-22 07:29:34"
+      },
+      "GPLc": {
+        "valeur": "1.010",
+        "maj": "2026-12-22 07:29:34"
+      },
+      "E10": {
+        "valeur": "1.801",
+        "maj": "2026-12-22 07:29:34"
+      },
+      "SP98": {
+        "valeur": "1.911",
+        "maj": "2026-12-22 07:29:34"
+      }
+    }
+  },
+  {
+    "id": "27300004",
+    "dep": "27",
+    "enseigne": "Leclerc",
+    "adresse": "Route de Rouen",
+    "cp": "27300",
+    "ville": "MENNEVAL",
+    "latitude": 49.105,
+    "longitude": 0.613,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.823",
+        "maj": "2026-12-23 01:16:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-23 01:16:00"
+      },
+      "E10": {
+        "valeur": "1.816",
+        "maj": "2026-12-23 01:16:00"
+      },
+      "SP98": {
+        "valeur": "1.901",
+        "maj": "2026-12-23 01:16:00"
+      }
+    }
+  },
+  {
+    "id": "27380003",
+    "dep": "27",
+    "enseigne": "Carrefour Market",
+    "adresse": "RUE DU GENERAL DE GAULLE",
+    "cp": "27380",
+    "ville": "Fleury-sur-Andelle",
+    "latitude": 49.36553,
+    "longitude": 1.35123,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.969",
+        "maj": "2026-12-22 08:38:48"
+      },
+      "E85": {
+        "valeur": "0.849",
+        "maj": "2026-12-22 08:38:48"
+      },
+      "E10": {
+        "valeur": "1.889",
+        "maj": "2026-12-22 08:38:48"
+      },
+      "SP98": {
+        "valeur": "1.979",
+        "maj": "2026-12-22 08:38:48"
+      }
+    }
+  },
+  {
+    "id": "27210009",
+    "dep": "27",
+    "enseigne": "Avia",
+    "adresse": "Autoroute A13",
+    "cp": "27210",
+    "ville": "Beuzeville",
+    "latitude": 49.324927258936995,
+    "longitude": 0.32840996171082,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.999",
+        "maj": "2026-12-22 15:23:38"
+      },
+      "E85": {
+        "valeur": "1.149",
+        "maj": "2026-12-15 15:30:23"
+      },
+      "GPLc": {
+        "valeur": "1.064",
+        "maj": "2026-12-15 15:30:23"
+      },
+      "E10": {
+        "valeur": "1.972",
+        "maj": "2026-12-22 15:23:38"
+      },
+      "SP98": {
+        "valeur": "2.081",
+        "maj": "2026-12-22 15:23:38"
+      }
+    }
+  },
+  {
+    "id": "27930002",
+    "dep": "27",
+    "enseigne": "Carrefour",
+    "adresse": "Route Nationnale 13",
+    "cp": "27930",
+    "ville": "GUICHAINVILLE",
+    "latitude": 49.01501,
+    "longitude": 1.17373,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.929",
+        "maj": "2026-12-22 07:07:54"
+      },
+      "E85": {
+        "valeur": "0.897",
+        "maj": "2026-12-22 07:07:54"
+      },
+      "E10": {
+        "valeur": "1.865",
+        "maj": "2026-12-22 07:07:55"
+      },
+      "SP98": {
+        "valeur": "1.949",
+        "maj": "2026-12-22 07:07:55"
+      }
+    }
+  },
+  {
+    "id": "27350004",
+    "dep": "27",
+    "enseigne": "Carrefour Contact",
+    "adresse": "19 RUE DU ROUMOIS",
+    "cp": "27350",
+    "ville": "ROUTOT",
+    "latitude": 49.37896,
+    "longitude": 0.72466,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.909",
+        "maj": "2026-12-18 08:47:43"
+      },
+      "SP95": {
+        "valeur": "1.909",
+        "maj": "2026-12-19 16:28:39"
+      },
+      "SP98": {
+        "valeur": "2.059",
+        "maj": "2026-11-27 12:48:58"
+      }
+    }
+  },
+  {
+    "id": "27110003",
+    "dep": "27",
+    "enseigne": "Intermarché",
+    "adresse": "39b Av. de la Libération",
+    "cp": "27110",
+    "ville": "Le Neubourg",
+    "latitude": 49.142559528875,
+    "longitude": 0.90352510818315,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.869",
+        "maj": "2026-12-22 09:46:59"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-10 08:34:41"
+      },
+      "E10": {
+        "valeur": "1.825",
+        "maj": "2026-12-22 09:46:59"
+      },
+      "SP98": {
+        "valeur": "1.936",
+        "maj": "2026-12-22 09:46:59"
+      }
+    }
+  },
+  {
+    "id": "27930010",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "4 ROUTE D'ORLEANS",
+    "cp": "27930",
+    "ville": "ANGERVILLE LA CAMPAGNE",
+    "latitude": 48.995722,
+    "longitude": 1.155791,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.980",
+        "maj": "2026-12-22 07:02:52"
+      },
+      "E85": {
+        "valeur": "0.921",
+        "maj": "2026-12-22 07:02:52"
+      },
+      "GPLc": {
+        "valeur": "1.118",
+        "maj": "2026-12-22 07:02:52"
+      },
+      "E10": {
+        "valeur": "1.938",
+        "maj": "2026-12-22 07:02:52"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-22 07:02:53"
+      }
+    }
+  },
+  {
+    "id": "27460002",
+    "dep": "27",
+    "enseigne": "TotalEnergies",
+    "adresse": "RN 15",
+    "cp": "27460",
+    "ville": "Igoville",
+    "latitude": 49.312,
+    "longitude": 1.158,
+    "carburants": {}
+  }
+]
