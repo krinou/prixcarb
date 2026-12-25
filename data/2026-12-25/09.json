@@ -1,0 +1,922 @@
+[
+  {
+    "id": "9210001",
+    "dep": "09",
+    "enseigne": "Carrefour Market",
+    "adresse": "La Sinsole",
+    "cp": "09210",
+    "ville": "LEZAT SUR LEZE",
+    "latitude": 43.28177,
+    "longitude": 1.34719,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.899",
+        "maj": "2026-12-24 16:00:21"
+      },
+      "E85": {
+        "valeur": "0.831",
+        "maj": "2026-12-24 16:00:22"
+      },
+      "E10": {
+        "valeur": "1.919",
+        "maj": "2026-12-24 16:00:22"
+      },
+      "SP98": {
+        "valeur": "2.006",
+        "maj": "2026-12-24 16:00:22"
+      }
+    }
+  },
+  {
+    "id": "9270003",
+    "dep": "09",
+    "enseigne": "Carrefour Contact",
+    "adresse": "LIEU DIT LE RAUNIER",
+    "cp": "09270",
+    "ville": "MAZERES",
+    "latitude": 43.24615,
+    "longitude": 1.67213,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.979",
+        "maj": "2026-12-17 09:11:04"
+      },
+      "E10": {
+        "valeur": "1.939",
+        "maj": "2026-12-17 09:11:04"
+      },
+      "SP98": {
+        "valeur": "2.019",
+        "maj": "2026-12-17 09:11:04"
+      }
+    }
+  },
+  {
+    "id": "9700001",
+    "dep": "09",
+    "enseigne": "Intermarché",
+    "adresse": "parc commercial de Saint Martin de Peyrelade",
+    "cp": "09700",
+    "ville": "Saverdun",
+    "latitude": 43.253,
+    "longitude": 1.565,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.899",
+        "maj": "2026-12-24 19:01:26"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-18 16:25:00"
+      },
+      "GPLc": {
+        "valeur": "1.075",
+        "maj": "2026-12-11 12:08:49"
+      },
+      "E10": {
+        "valeur": "1.909",
+        "maj": "2026-12-24 19:01:27"
+      },
+      "SP98": {
+        "valeur": "1.995",
+        "maj": "2026-12-12 19:42:00"
+      }
+    }
+  },
+  {
+    "id": "9300008",
+    "dep": "09",
+    "enseigne": "Carrefour Contact",
+    "adresse": "Avenue de Lavelanet",
+    "cp": "09300",
+    "ville": "Bélesta",
+    "latitude": 42.90779,
+    "longitude": 1.92702,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.092",
+        "maj": "2026-12-02 11:15:40"
+      },
+      "E10": {
+        "valeur": "1.973",
+        "maj": "2026-12-02 11:15:40"
+      },
+      "SP98": {
+        "valeur": "2.055",
+        "maj": "2026-12-02 11:15:40"
+      }
+    }
+  },
+  {
+    "id": "9400002",
+    "dep": "09",
+    "enseigne": "Esso",
+    "adresse": "54 Avenue Victor Pilhes",
+    "cp": "09400",
+    "ville": "TARASCON-SUR-ARIèGE",
+    "latitude": 42.85117,
+    "longitude": 1.60378,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.255",
+        "maj": "2026-12-14 14:21:09"
+      },
+      "E85": {
+        "valeur": "0.945",
+        "maj": "2026-11-18 13:20:10"
+      },
+      "E10": {
+        "valeur": "2.269",
+        "maj": "2026-10-30 11:42:37"
+      },
+      "SP98": {
+        "valeur": "2.389",
+        "maj": "2026-10-30 11:41:45"
+      }
+    }
+  },
+  {
+    "id": "9600002",
+    "dep": "09",
+    "enseigne": "Indépendant sans enseigne",
+    "adresse": "17 Avenue du 8 Mai 1945",
+    "cp": "09600",
+    "ville": "Laroque-d'Olmes",
+    "latitude": 42.97313,
+    "longitude": 1.86715,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.995",
+        "maj": "2026-12-22 08:13:56"
+      },
+      "SP95": {
+        "valeur": "1.978",
+        "maj": "2026-12-22 08:14:14"
+      },
+      "E85": {
+        "valeur": "0.893",
+        "maj": "2026-12-22 08:14:29"
+      },
+      "SP98": {
+        "valeur": "2.039",
+        "maj": "2026-12-22 08:14:43"
+      }
+    }
+  },
+  {
+    "id": "9000007",
+    "dep": "09",
+    "enseigne": "Carrefour Contact",
+    "adresse": "rue des Bruilhols",
+    "cp": "09000",
+    "ville": "Foix",
+    "latitude": 42.97538,
+    "longitude": 1.60782,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.049",
+        "maj": "2026-12-24 14:58:23"
+      },
+      "E10": {
+        "valeur": "2.029",
+        "maj": "2026-12-24 14:58:23"
+      },
+      "SP98": {
+        "valeur": "2.119",
+        "maj": "2026-12-24 14:58:23"
+      }
+    }
+  },
+  {
+    "id": "9500002",
+    "dep": "09",
+    "enseigne": "Indépendant sans enseigne",
+    "adresse": "Avenue Gabriel Faure",
+    "cp": "09500",
+    "ville": "MIREPOIX",
+    "latitude": 43.08856,
+    "longitude": 1.86719,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.120",
+        "maj": "2026-12-23 10:10:19"
+      },
+      "SP95": {
+        "valeur": "2.070",
+        "maj": "2026-11-18 16:53:49"
+      },
+      "SP98": {
+        "valeur": "2.170",
+        "maj": "2026-11-18 16:54:13"
+      }
+    }
+  },
+  {
+    "id": "9200001",
+    "dep": "09",
+    "enseigne": "Carrefour Market",
+    "adresse": "ROUTE D'EYCHEIL",
+    "cp": "09200",
+    "ville": "SAINT-GIRONS",
+    "latitude": 42.97351,
+    "longitude": 1.15207,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.969",
+        "maj": "2026-12-22 09:12:07"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-22 09:12:07"
+      },
+      "E10": {
+        "valeur": "1.949",
+        "maj": "2026-12-23 16:54:19"
+      },
+      "SP98": {
+        "valeur": "2.059",
+        "maj": "2026-12-23 16:54:20"
+      }
+    }
+  },
+  {
+    "id": "9190005",
+    "dep": "09",
+    "enseigne": "Avia",
+    "adresse": "Route de Toulouse (direction Saint Girons)",
+    "cp": "09190",
+    "ville": "Saint-Lizier",
+    "latitude": 43.002737851713995,
+    "longitude": 1.1307747936616,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.129",
+        "maj": "2026-12-23 23:50:00"
+      },
+      "E85": {
+        "valeur": "0.995",
+        "maj": "2026-12-23 23:50:00"
+      },
+      "E10": {
+        "valeur": "1.959",
+        "maj": "2026-12-23 23:50:00"
+      },
+      "SP98": {
+        "valeur": "2.049",
+        "maj": "2026-12-23 23:50:00"
+      }
+    }
+  },
+  {
+    "id": "9350003",
+    "dep": "09",
+    "enseigne": "Carrefour Contact",
+    "adresse": "ROUTE DE DAUMAZAN",
+    "cp": "09350",
+    "ville": "Les Bordes-sur-Arize",
+    "latitude": 43.10816,
+    "longitude": 1.37494,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.950",
+        "maj": "2026-12-16 15:59:37"
+      },
+      "SP95": {
+        "valeur": "1.960",
+        "maj": "2026-12-16 15:59:38"
+      },
+      "SP98": {
+        "valeur": "2.020",
+        "maj": "2026-12-16 15:59:38"
+      }
+    }
+  },
+  {
+    "id": "9190002",
+    "dep": "09",
+    "enseigne": "Intermarché",
+    "adresse": "Le Pont du Baup",
+    "cp": "09190",
+    "ville": "SAINT-LIZIER",
+    "latitude": 42.993,
+    "longitude": 1.141,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.929",
+        "maj": "2026-12-24 08:30:00"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-05 08:30:00"
+      },
+      "E10": {
+        "valeur": "1.899",
+        "maj": "2026-12-24 08:30:00"
+      },
+      "SP98": {
+        "valeur": "2.029",
+        "maj": "2026-12-19 19:30:00"
+      }
+    }
+  },
+  {
+    "id": "9000004",
+    "dep": "09",
+    "enseigne": "Leclerc",
+    "adresse": "Route d'Espagne",
+    "cp": "09000",
+    "ville": "FOIX",
+    "latitude": 42.945742840922996,
+    "longitude": 1.6260957421248,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.888",
+        "maj": "2026-12-23 09:18:12"
+      },
+      "E85": {
+        "valeur": "0.844",
+        "maj": "2026-12-22 09:50:22"
+      },
+      "E10": {
+        "valeur": "1.918",
+        "maj": "2026-12-22 09:50:22"
+      },
+      "SP98": {
+        "valeur": "2.018",
+        "maj": "2026-12-22 09:50:22"
+      }
+    }
+  },
+  {
+    "id": "9100004",
+    "dep": "09",
+    "enseigne": "Leclerc",
+    "adresse": "Avenue des Pyrénées",
+    "cp": "09100",
+    "ville": "SAINT-JEAN-DU-FALGA",
+    "latitude": 43.084,
+    "longitude": 1.63,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.865",
+        "maj": "2026-12-24 09:00:00"
+      },
+      "E85": {
+        "valeur": "0.835",
+        "maj": "2026-12-24 09:00:00"
+      },
+      "GPLc": {
+        "valeur": "1.095",
+        "maj": "2026-12-24 09:00:00"
+      },
+      "E10": {
+        "valeur": "1.895",
+        "maj": "2026-12-24 09:00:00"
+      },
+      "SP98": {
+        "valeur": "1.995",
+        "maj": "2026-12-24 09:00:00"
+      }
+    }
+  },
+  {
+    "id": "9110003",
+    "dep": "09",
+    "enseigne": "Carrefour Contact",
+    "adresse": "ZA N20 ALLEE DU BOIS DES ESQUERS",
+    "cp": "09110",
+    "ville": "PERLES ET CASTELET",
+    "latitude": 42.73054,
+    "longitude": 1.7992,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.999",
+        "maj": "2026-12-02 08:14:12"
+      },
+      "E10": {
+        "valeur": "1.970",
+        "maj": "2026-12-02 08:14:12"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-02 08:14:12"
+      }
+    }
+  },
+  {
+    "id": "9300005",
+    "dep": "09",
+    "enseigne": "Carrefour Market",
+    "adresse": "RUE DU 8 MAI 1945",
+    "cp": "09300",
+    "ville": "LAVELANET",
+    "latitude": 42.92841,
+    "longitude": 1.85814,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.997",
+        "maj": "2026-12-15 13:27:49"
+      },
+      "E10": {
+        "valeur": "1.920",
+        "maj": "2026-12-07 12:47:54"
+      },
+      "SP98": {
+        "valeur": "2.028",
+        "maj": "2026-12-07 12:47:55"
+      }
+    }
+  },
+  {
+    "id": "9200003",
+    "dep": "09",
+    "enseigne": "Indépendant sans enseigne",
+    "adresse": "5 avenue de la Résistance",
+    "cp": "09200",
+    "ville": "Saint-Girons",
+    "latitude": 42.97935,
+    "longitude": 1.1445,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.987",
+        "maj": "2026-12-16 18:47:02"
+      },
+      "SP95": {
+        "valeur": "1.987",
+        "maj": "2026-12-16 18:53:35"
+      },
+      "E85": {
+        "valeur": "0.987",
+        "maj": "2026-12-16 18:47:02"
+      },
+      "GPLc": {
+        "valeur": "1.097",
+        "maj": "2026-12-16 18:47:02"
+      },
+      "E10": {
+        "valeur": "1.947",
+        "maj": "2026-12-16 18:53:36"
+      },
+      "SP98": {
+        "valeur": "2.067",
+        "maj": "2026-12-16 18:47:02"
+      }
+    }
+  },
+  {
+    "id": "9400001",
+    "dep": "09",
+    "enseigne": "Système U",
+    "adresse": "Route de Quié",
+    "cp": "09400",
+    "ville": "Tarascon-sur-Ariège",
+    "latitude": 42.845,
+    "longitude": 1.598,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.915",
+        "maj": "2026-12-18 09:22:58"
+      },
+      "SP95": {
+        "valeur": "1.989",
+        "maj": "2026-12-22 11:31:49"
+      },
+      "E85": {
+        "valeur": "0.899",
+        "maj": "2026-11-17 10:14:16"
+      },
+      "E10": {
+        "valeur": "1.929",
+        "maj": "2026-12-18 09:22:58"
+      },
+      "SP98": {
+        "valeur": "2.059",
+        "maj": "2026-12-18 09:22:58"
+      }
+    }
+  },
+  {
+    "id": "9190004",
+    "dep": "09",
+    "enseigne": "Indépendant sans enseigne",
+    "adresse": "60 ROUTE DE TOULOUSE",
+    "cp": "09190",
+    "ville": "Saint-Lizier",
+    "latitude": 43.006038629003,
+    "longitude": 1.125781769696,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.969",
+        "maj": "2026-12-17 12:45:00"
+      },
+      "SP95": {
+        "valeur": "1.968",
+        "maj": "2026-12-17 12:45:00"
+      },
+      "E10": {
+        "valeur": "1.899",
+        "maj": "2026-12-17 12:45:00"
+      }
+    }
+  },
+  {
+    "id": "9600003",
+    "dep": "09",
+    "enseigne": "Intermarché",
+    "adresse": "Avenue du 11 Novembre 1918",
+    "cp": "09600",
+    "ville": "Laroque-d'Olmes",
+    "latitude": 42.9786,
+    "longitude": 1.86859,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.919",
+        "maj": "2026-12-24 14:48:52"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-04 08:48:32"
+      },
+      "E10": {
+        "valeur": "1.922",
+        "maj": "2026-12-24 14:48:52"
+      },
+      "SP98": {
+        "valeur": "2.039",
+        "maj": "2026-12-21 10:30:31"
+      }
+    }
+  },
+  {
+    "id": "9110001",
+    "dep": "09",
+    "enseigne": "Intermarché",
+    "adresse": "RN 20",
+    "cp": "09110",
+    "ville": "SAVIGNAC-LES-ORMEAUX",
+    "latitude": 42.73,
+    "longitude": 1.821,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.890",
+        "maj": "2026-12-18 09:26:02"
+      },
+      "SP95": {
+        "valeur": "1.980",
+        "maj": "2026-12-11 10:36:12"
+      },
+      "E10": {
+        "valeur": "1.928",
+        "maj": "2026-12-11 10:36:13"
+      }
+    }
+  },
+  {
+    "id": "9500001",
+    "dep": "09",
+    "enseigne": "TotalEnergies Access",
+    "adresse": "247 AV CHARLES DE GAULLE",
+    "cp": "09500",
+    "ville": "Mirepoix",
+    "latitude": 43.085,
+    "longitude": 1.876,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.869",
+        "maj": "2026-12-24 07:41:47"
+      },
+      "E85": {
+        "valeur": "0.919",
+        "maj": "2026-12-12 08:15:13"
+      },
+      "E10": {
+        "valeur": "1.899",
+        "maj": "2026-12-24 07:41:47"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-22 07:50:47"
+      }
+    }
+  },
+  {
+    "id": "9100001",
+    "dep": "09",
+    "enseigne": "Intermarché",
+    "adresse": "Route de Mirepoix",
+    "cp": "09100",
+    "ville": "PAMIERS",
+    "latitude": 43.103,
+    "longitude": 1.631,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.930",
+        "maj": "2026-12-24 10:46:24"
+      },
+      "SP95": {
+        "valeur": "1.995",
+        "maj": "2026-12-24 10:46:24"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-07 08:40:07"
+      },
+      "E10": {
+        "valeur": "1.920",
+        "maj": "2026-12-24 10:46:24"
+      }
+    }
+  },
+  {
+    "id": "9220001",
+    "dep": "09",
+    "enseigne": "Supermarchés Spar",
+    "adresse": "6 Rue de l'Eglise",
+    "cp": "09220",
+    "ville": "VICDESSOS",
+    "latitude": 42.7699,
+    "longitude": 1.50032,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.999",
+        "maj": "2026-12-16 16:18:31"
+      },
+      "E10": {
+        "valeur": "1.959",
+        "maj": "2026-12-16 16:18:31"
+      },
+      "SP98": {
+        "valeur": "2.099",
+        "maj": "2026-11-06 16:23:35"
+      }
+    }
+  },
+  {
+    "id": "9300002",
+    "dep": "09",
+    "enseigne": "Système U",
+    "adresse": "Route de FOIX",
+    "cp": "09300",
+    "ville": "Lavelanet",
+    "latitude": 42.937,
+    "longitude": 1.853,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.919",
+        "maj": "2026-12-24 17:56:32"
+      },
+      "E85": {
+        "valeur": "0.889",
+        "maj": "2026-12-05 19:00:00"
+      },
+      "E10": {
+        "valeur": "1.920",
+        "maj": "2026-12-19 08:58:48"
+      },
+      "SP98": {
+        "valeur": "2.009",
+        "maj": "2026-12-15 09:30:16"
+      }
+    }
+  },
+  {
+    "id": "9000006",
+    "dep": "09",
+    "enseigne": "Intermarché",
+    "adresse": "Route d'Espagne",
+    "cp": "09000",
+    "ville": "Foix",
+    "latitude": 42.949216138418,
+    "longitude": 1.6263515913231,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.889",
+        "maj": "2026-12-23 08:38:14"
+      },
+      "SP95": {
+        "valeur": "1.989",
+        "maj": "2026-12-22 08:43:29"
+      },
+      "E10": {
+        "valeur": "1.919",
+        "maj": "2026-12-22 08:43:30"
+      }
+    }
+  },
+  {
+    "id": "9340001",
+    "dep": "09",
+    "enseigne": "Système U",
+    "adresse": "120 rue Clément Ader",
+    "cp": "09340",
+    "ville": "Verniolle",
+    "latitude": 43.074,
+    "longitude": 1.644,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.865",
+        "maj": "2026-12-22 09:55:10"
+      },
+      "GPLc": {
+        "valeur": "1.095",
+        "maj": "2026-12-17 15:42:16"
+      },
+      "E10": {
+        "valeur": "1.895",
+        "maj": "2026-12-22 09:55:11"
+      },
+      "SP98": {
+        "valeur": "1.995",
+        "maj": "2026-12-20 12:30:00"
+      }
+    }
+  },
+  {
+    "id": "9500003",
+    "dep": "09",
+    "enseigne": "Système U",
+    "adresse": "13 avenue CHARLES DE GAULLE",
+    "cp": "09500",
+    "ville": "MIREPOIX",
+    "latitude": 43.084,
+    "longitude": 1.877,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.888",
+        "maj": "2026-12-24 09:01:44"
+      },
+      "SP95": {
+        "valeur": "1.990",
+        "maj": "2026-12-24 09:01:45"
+      },
+      "E85": {
+        "valeur": "0.854",
+        "maj": "2026-12-24 09:01:45"
+      },
+      "E10": {
+        "valeur": "1.920",
+        "maj": "2026-12-24 09:01:45"
+      },
+      "SP98": {
+        "valeur": "2.057",
+        "maj": "2026-12-24 09:01:45"
+      }
+    }
+  },
+  {
+    "id": "9000003",
+    "dep": "09",
+    "enseigne": "TotalEnergies",
+    "adresse": "CONCESSIONNAIRE RENAULT -ROUTE D",
+    "cp": "09000",
+    "ville": "FOIX",
+    "latitude": 42.949674021199996,
+    "longitude": 1.62517428827,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.881",
+        "maj": "2026-12-24 07:48:16"
+      },
+      "E85": {
+        "valeur": "0.929",
+        "maj": "2026-12-04 07:22:28"
+      },
+      "E10": {
+        "valeur": "1.909",
+        "maj": "2026-12-24 07:48:16"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-22 07:29:40"
+      }
+    }
+  },
+  {
+    "id": "9100003",
+    "dep": "09",
+    "enseigne": "TotalEnergies",
+    "adresse": "6 Avenue de Foix",
+    "cp": "09100",
+    "ville": "PAMIERS",
+    "latitude": 43.104,
+    "longitude": 1.621,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.860",
+        "maj": "2026-12-25 00:01:00"
+      },
+      "E10": {
+        "valeur": "1.890",
+        "maj": "2026-12-25 00:01:00"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-25 00:01:00"
+      }
+    }
+  },
+  {
+    "id": "9140003",
+    "dep": "09",
+    "enseigne": "TotalEnergies",
+    "adresse": "25 Route de Saint Girons",
+    "cp": "09140",
+    "ville": "Oust",
+    "latitude": 42.883,
+    "longitude": 1.215,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.961",
+        "maj": "2026-12-23 07:58:02"
+      },
+      "E85": {
+        "valeur": "0.894",
+        "maj": "2026-12-12 08:10:36"
+      },
+      "E10": {
+        "valeur": "1.911",
+        "maj": "2026-12-23 07:58:02"
+      },
+      "SP98": {
+        "valeur": "1.990",
+        "maj": "2026-12-12 08:10:37"
+      }
+    }
+  },
+  {
+    "id": "9100002",
+    "dep": "09",
+    "enseigne": "TotalEnergies",
+    "adresse": "CARREFOUR DE LESTANG",
+    "cp": "09100",
+    "ville": "PAMIERS",
+    "latitude": 43.12,
+    "longitude": 1.611,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.860",
+        "maj": "2026-12-24 19:54:49"
+      },
+      "E85": {
+        "valeur": "0.921",
+        "maj": "2026-12-24 19:54:49"
+      },
+      "E10": {
+        "valeur": "1.890",
+        "maj": "2026-12-24 19:54:49"
+      }
+    }
+  },
+  {
+    "id": "9100006",
+    "dep": "09",
+    "enseigne": "Intermarché",
+    "adresse": "La Cavalerie",
+    "cp": "09100",
+    "ville": "PAMIERS",
+    "latitude": 43.137,
+    "longitude": 1.606,
+    "carburants": {
+      "Gazole": {
+        "valeur": "1.865",
+        "maj": "2026-12-22 11:05:51"
+      },
+      "E85": {
+        "valeur": "0.839",
+        "maj": "2026-12-22 11:05:51"
+      },
+      "E10": {
+        "valeur": "1.895",
+        "maj": "2026-12-24 09:33:39"
+      },
+      "SP98": {
+        "valeur": "1.995",
+        "maj": "2026-12-22 11:05:51"
+      }
+    }
+  },
+  {
+    "id": "9240004",
+    "dep": "09",
+    "enseigne": "Carrefour Express",
+    "adresse": "45 faubourg sainte croix",
+    "cp": "09240",
+    "ville": "La bastide de serou",
+    "latitude": 43.01223,
+    "longitude": 1.43118,
+    "carburants": {
+      "Gazole": {
+        "valeur": "2.018",
+        "maj": "2026-12-21 11:00:56"
+      },
+      "E10": {
+        "valeur": "1.990",
+        "maj": "2026-12-21 11:00:56"
+      },
+      "SP98": {
+        "valeur": "2.076",
+        "maj": "2026-12-21 11:00:57"
+      }
+    }
+  }
+]
