@@ -72,20 +72,20 @@
     "maxLon": 4.153
   },
   {
-    "dep": "12",
-    "nbStations": 89,
-    "minLat": 43.832,
-    "maxLat": 44.837,
-    "minLon": 1.987,
-    "maxLon": 3.30473
-  },
-  {
     "dep": "34",
     "nbStations": 162,
     "minLat": 43.26912,
     "maxLat": 43.93026,
     "minLon": 2.69757,
     "maxLon": 4.178
+  },
+  {
+    "dep": "12",
+    "nbStations": 89,
+    "minLat": 43.832,
+    "maxLat": 44.837,
+    "minLon": 1.987,
+    "maxLon": 3.30473
   },
   {
     "dep": "93",
@@ -144,20 +144,20 @@
     "maxLon": 4.752
   },
   {
-    "dep": "59",
-    "nbStations": 253,
-    "minLat": 50.01785,
-    "maxLat": 51.06257,
-    "minLon": 2.1123,
-    "maxLon": 4.1488
-  },
-  {
     "dep": "60",
     "nbStations": 119,
     "minLat": 49.0967,
     "maxLat": 49.666,
     "minLon": 1.71991,
     "maxLon": 3.05
+  },
+  {
+    "dep": "59",
+    "nbStations": 253,
+    "minLat": 50.01785,
+    "maxLat": 51.06257,
+    "minLon": 2.1123,
+    "maxLon": 4.1488
   },
   {
     "dep": "07",
@@ -192,14 +192,6 @@
     "maxLon": 2.00547
   },
   {
-    "dep": "19",
-    "nbStations": 64,
-    "minLat": 44.973,
-    "maxLat": 45.662,
-    "minLon": 1.33698,
-    "maxLon": 2.50005
-  },
-  {
     "dep": "21",
     "nbStations": 126,
     "minLat": 46.92064,
@@ -222,6 +214,14 @@
     "maxLat": 44.337,
     "minLon": 0.851,
     "maxLon": 1.85779
+  },
+  {
+    "dep": "19",
+    "nbStations": 64,
+    "minLat": 44.973,
+    "maxLat": 45.662,
+    "minLon": 1.33698,
+    "maxLon": 2.50005
   },
   {
     "dep": "62",
